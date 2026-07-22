@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>com.pitchwingman.app</string>
+
+	<key>CFBundleName</key>
+	<string>PitchWingman</string>
+
+	<key>CFBundleDisplayName</key>
+	<string>PitchWingman</string>
+
+	<key>CFBundleExecutable</key>
+	<string>PitchWingman</string>
+
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+
+	<key>CFBundleVersion</key>
+	<string>1</string>
+
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+
+	<key>NSHighResolutionCapable</key>
+	<true/>
+
+	<!-- Normal windowed app, not a menu-bar-only agent. -->
+	<key>LSUIElement</key>
+	<false/>
+
+	<key>NSMicrophoneUsageDescription</key>
+	<string>PitchWingman uses the microphone to listen to your pitch and provide live coaching feedback.</string>
+
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>PitchWingman uses speech recognition to transcribe your pitch as you speak.</string>
+
+	<key>NSCameraUsageDescription</key>
+	<string>PitchWingman does not currently use the camera, but may request access for future features.</string>
+</dict>
+</plist>

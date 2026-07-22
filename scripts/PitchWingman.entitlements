@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Hackathon build: App Sandbox intentionally OFF so the app can freely
+	     talk to ScreenCaptureKit / mic / speech without container restrictions. -->
+	<key>com.apple.security.app-sandbox</key>
+	<false/>
+
+	<key>com.apple.security.device.audio-input</key>
+	<true/>
+
+	<!-- No camera use in this app. -->
+	<key>com.apple.security.device.camera</key>
+	<false/>
+</dict>
+</plist>

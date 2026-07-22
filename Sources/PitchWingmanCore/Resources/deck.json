@@ -1,0 +1,129 @@
+{
+  "title": "Acme — Seed Pitch",
+  "slides": [
+    {
+      "title": "Acme",
+      "subtitle": "The operating system for field service teams"
+    },
+    {
+      "title": "The Problem",
+      "subtitle": "Field service still runs on paper and phone calls",
+      "bullets": [
+        "Dispatchers juggle spreadsheets, texts, and whiteboards",
+        "30% of jobs get rescheduled from bad dispatch data",
+        "No system of record between the office and the van",
+        "Owners fly blind on margin until the month closes"
+      ]
+    },
+    {
+      "title": "Why Now",
+      "bullets": [
+        "5M field techs went smartphone-first since 2020",
+        "Legacy tools (ServiceTitan, Jobber) priced for enterprise",
+        "SMBs finally ready to pay for software that saves a truck-roll",
+        "Offline-first mobile is finally reliable in the field"
+      ]
+    },
+    {
+      "title": "The Product",
+      "subtitle": "Dispatch, routing, and invoicing in one app",
+      "bullets": [
+        "Drag-and-drop dispatch board with live tech locations",
+        "Route optimization that cuts windshield time 22%",
+        "Invoice and take payment before leaving the driveway",
+        "Works offline in the van, syncs when back online"
+      ]
+    },
+    {
+      "title": "How It Works",
+      "bullets": [
+        "Office schedules and dispatches from the web console",
+        "Techs run the day from the mobile app, fully offline",
+        "Every job captures photos, parts, and signed approval",
+        "Owner dashboard shows revenue and margin in real time"
+      ]
+    },
+    {
+      "title": "Traction",
+      "subtitle": "Fourteen months post-launch",
+      "stats": [
+        { "label": "ARR", "value": "$1.4M" },
+        { "label": "Paying logos", "value": "42" },
+        { "label": "MoM growth", "value": "14%" }
+      ],
+      "bullets": [
+        "Net revenue retention 112%",
+        "Payback under 10 months, fully self-serve onboarding"
+      ]
+    },
+    {
+      "title": "Business Model",
+      "subtitle": "Per-seat SaaS + payments take rate",
+      "stats": [
+        { "label": "ACV", "value": "$9.6K" },
+        { "label": "Gross margin", "value": "78%" },
+        { "label": "Payments attach", "value": "61%" }
+      ],
+      "bullets": [
+        "$40 per tech / month, 5-seat median",
+        "0.5% payments margin on $180M processed run-rate"
+      ]
+    },
+    {
+      "title": "Market",
+      "subtitle": "Bottoms-up, US + EU",
+      "stats": [
+        { "label": "TAM", "value": "$40B" },
+        { "label": "SAM", "value": "$12B" },
+        { "label": "Businesses", "value": "8M" }
+      ],
+      "bullets": [
+        "HVAC, plumbing, electrical, pest, and cleaning to start",
+        "Land one trade, expand across the owner's other crews"
+      ]
+    },
+    {
+      "title": "Competition",
+      "subtitle": "Where we win",
+      "bullets": [
+        "ServiceTitan: powerful but enterprise-priced and slow to deploy",
+        "Jobber / Housecall Pro: SMB, but weak dispatch and offline",
+        "Acme: proprietary dispatch data + offline-first, deployed in a day"
+      ]
+    },
+    {
+      "title": "Go-To-Market",
+      "stats": [
+        { "label": "CAC", "value": "$2.1K" },
+        { "label": "LTV / CAC", "value": "4.6x" }
+      ],
+      "bullets": [
+        "Self-serve trial converts 18% to paid",
+        "Trade-association partnerships drive low-CAC pipeline",
+        "Expansion revenue from added seats and payments"
+      ]
+    },
+    {
+      "title": "The Team",
+      "bullets": [
+        "2x founder, prior exit in field-service SaaS",
+        "Ex-Google engineering lead, scaled dispatch at DoorDash",
+        "Advisors from Salesforce and ServiceTitan"
+      ]
+    },
+    {
+      "title": "The Ask",
+      "subtitle": "Raising a $4M seed",
+      "stats": [
+        { "label": "Raise", "value": "$4M" },
+        { "label": "Runway", "value": "18 mo" },
+        { "label": "Target", "value": "$5M ARR" }
+      ],
+      "bullets": [
+        "Scale GTM across three new trades",
+        "Ship the payments and inventory modules",
+        "Grow from 42 to 250 logos"
+      ]
+    }
+  ]
+}
